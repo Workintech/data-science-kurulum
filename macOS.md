@@ -156,7 +156,7 @@ code
 
 :heavy_check_mark: Eğer VS Code açıldı ise her şey yolunda :+1:
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## VS Code Eklentileri
