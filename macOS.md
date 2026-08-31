@@ -206,7 +206,7 @@ Kurulum bitince aşağıdaki gibi bir ekran ile karşılaşacaksınız:
 
 :heavy_check_mark: Benzer bir ekran görüyorsanız, her şey yolunda demektir. Diğer adımlarla devam edebilirsiniz. :+1:
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## direnv
@@ -268,7 +268,7 @@ gh auth status
 
 :heavy_check_mark: `Logged in to github.com as <YOUR USERNAME> ` mesajını alıyorsak her şey yolunda demektir ve sonraki adımlarla ilerleyebiliriz :+1:
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## Dotfiles
@@ -291,7 +291,7 @@ cd ~/code/$GITHUB_USERNAME/data-science-kurulum/dotfiles && zsh git_setup.sh
 
 ☝️ Bu işlem sizden adınızı (**Adınız Soyadınız**) ve e-posta adresinizi isteyecektir.
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 Şimdi terminal'i quit edelim.
 
@@ -369,7 +369,7 @@ Sonra python'u tekrar yüklemeyi deneyin :
 pyenv install 3.12.9
 ```
 
-:x: Hala hata almaya devam ediyorsanız slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Hala hata almaya devam ediyorsanız ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 </details>
 
@@ -415,7 +415,7 @@ Sonra python yüklemeyi tekrar deneyin:
 pyenv install 3.12.9
 ```
 
-:x: Hala hata almaya devam ediyorsanız slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Hala hata almaya devam ediyorsanız ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 </details>
 
@@ -431,7 +431,7 @@ exec zsh
 
 Çalıştığından emin olmak için `python --version` kodunu çalıştırın. `3.12.9` görüyorsanız, her şey yolunda demektir!
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## Python Sanal Ortamı
