@@ -36,7 +36,7 @@ if (( ${#missing[@]} )); then
   sentence='❌ Maalesef, bazı paketler eksik: '
   sentence+=$missing
   echo $sentence
-  echo '👉 python kurulumu için Slack'te Data-yardım kanalından yardım isteyin.'
+  echo '👉 python kurulumu için "ASK AI -> Eğitmene Sor" kısmından yardım isteyebilirsin.'
   echo '   Eğitmen notu: İlk olarak pyathon paket kurulumları tekrar yapılmalı.'
   exit 1
 else
