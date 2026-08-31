@@ -30,7 +30,7 @@ Bilgisayarınızın BIOS’unda Virtualization seçeneklerinin etkinleştirildi�
 
 :heavy_check_mark: Eğer resimdeki gibi "Virtualization: Enabled" görüyorsanız hazırsınız dmektir ve sonraki adımlarla devam edebilirsiniz.
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 
@@ -61,7 +61,7 @@ wsl --install
 
 :heavy_check_mark: Eğer hata almadı iseniz bilgisayarınızı restart edin ve sonraki adımlarla devam edin :+1:
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## Ubuntu
@@ -130,7 +130,7 @@ wsl -l -v
 
   Değişiklikleri **yalnızca bu klasöre** uygulayın ve Ubuntu WSL sürümünü tekrar dönüştürmeyi deneyin.
 
-  :x: Sorun devam ediyorsa slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+  :x: Sorun devam ediyorsa ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 </details>
 
@@ -148,7 +148,7 @@ whoami
 
 Kullanıcı adınızı size göstermeli.
 
-:x: Eğer `root` olarak görünüyorsa **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Eğer `root` olarak görünüyorsa ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## Visual Studio Code
@@ -189,7 +189,7 @@ code .
 
 ![](images/windows_remote_wsl.png)
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 
@@ -403,7 +403,7 @@ gh --version
 
 :heavy_check_mark: `gh version X.Y.Z (YYYY-MM-DD)` gibi bir ifade çıktı ise her şey hazır demektir.:+1:
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## Oh-my-zsh
@@ -425,7 +425,7 @@ Kurulum bitince aşağıdaki gibi bir ekran ile karşılaşacaksınız:
 
 :heavy_check_mark: Benzer bir ekran görüyorsanız, her şey yolunda demektir. Diğer adımlarla devam edebilirsiniz. :+1:
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 
@@ -452,7 +452,7 @@ Ardından, aşağıdaki komutun `"Tarayıcı tanımlandı 👌"` sonucunu dönd�
 [ -z "$BROWSER" ] && echo "ERROR: BROWSER environment variable tanımlaması yapın ⚠️" || echo "Tarayıcı tanımlandı 👌"
 ```
 
-:x: Hata alırsanız slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Hata alırsanız ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## direnv
@@ -515,7 +515,7 @@ gh auth status
 
 :heavy_check_mark: `Logged in to github.com as <YOUR USERNAME> ` mesajını alıyorsak her şey yolunda demektir ve sonraki adımlarla ilerleyebiliriz :+1:
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 
 ## Dotfiles
@@ -538,7 +538,7 @@ cd ~/code/$GITHUB_USERNAME/data-science-kurulum/dotfiles && zsh git_setup.sh
 
 ☝️ Bu işlem sizden adınızı (**Adınız Soyadınız**) ve e-posta adresinizi isteyecektir.
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 Şimdi terminal'i quit edelim.
 
@@ -623,7 +623,7 @@ Sonra python'u tekrar yüklemeyi deneyin :
 pyenv install 3.12.9
 ```
 
-:x: Hala hata almaya devam ediyorsanız slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Hala hata almaya devam ediyorsanız ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 </details>
 <br>
@@ -638,7 +638,7 @@ exec zsh
 
 Çalıştığından emin olmak için `python --version` kodunu çalıştırın. `3.12.9` görüyorsanız, her şey yolunda demektir!
 
-:x: Aksi durumda slack'te **Data-Yardım** kanalından yardım isteyebilirsiniz.
+:x: Aksi durumda ASK AI -> Eğitmene Sor üzerinden yardım isteyebilirsiniz.
 
 ## Python Sanal Ortamı
 
